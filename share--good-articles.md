@@ -1,1 +1,1 @@
-https://slack-files.com/TD75NKYGM-FD6D67EMN-2b2da82c34
+trang hay về web token golang: https://github.com/auth0-community/go-auth0 https://github.com/auth0-community/go-auth0
